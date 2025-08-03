@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carosel</title>
+  <link rel="stylesheet" href="./carosel.css">
+</head>
+<body>
+  <div class="container">
+    <main class="wrapper">
+      <header class="theHead">
+        <div class="theLogo">
+          <img src="download.png" alt="Jumia logo">
+        </div>
+        <div class="theSearchBar">
+          <input type="text" name="Search" placeholder="Search products" id="theInputField">
+        </div>
+      </header>
+      <section class="theBody">
+        <div class="theWriteUp">
+          <h1>Check Out My<br>Carousel</h1>
+        </div>
+        <div class="lessThan">
+          <button onclick="lessThanBtn()"><</button>
+        </div>
+        <div id="theCarosel"></div>
+        <div id="char" hidden>0</div>
+        <div class="greaterThan">
+          <button onclick="greaterThan()">></button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./carolsel.js"></script>
+</body>
+</html>
